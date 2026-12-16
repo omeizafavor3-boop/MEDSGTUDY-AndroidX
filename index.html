@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1930">
+  <meta name="description" content="MEDSTUDY – CUSTECH Medical Suite">
+  <title>MEDSTUDY | CUSTECH Medical Suite</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="dashboard">
+        <span class="brand-mark">M</span>
+        <span><strong>MEDSTUDY</strong><small>CUSTECH Medical Suite</small></span>
+      </a>
+      <div class="side-label">STUDY SPACE</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-item" data-view="courses"><span>▤</span> My courses</button>
+        <button class="nav-item" data-view="exam"><span>◷</span> Exam simulator</button>
+        <button class="nav-item" data-view="practicals"><span>⚗</span> Practicals</button>
+        <button class="nav-item" data-view="pdf"><span>⇧</span> PDF & AI Tutor</button>
+        <button class="nav-item" data-view="progress"><span>▥</span> My progress</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="year-chip">100 LEVEL <span>2026/2027</span></div>
+        <p>Build understanding. Practise consistently. Excel with confidence.</p>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">CUSTECH <span>/</span> <b id="crumb">Dashboard</b></div>
+        <div class="top-actions">
+          <span class="status-dot"></span><span class="online-label">Study space</span>
+          <button class="avatar" id="profileBtn" title="Edit profile">S</button>
+        </div>
+      </header>
+
+      <section class="content" id="appContent" aria-live="polite"></section>
+      <footer class="footer">MEDSTUDY <span>•</span> Independent student study tool <span>•</span> Verify learning materials with your lecturers.</footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+  </div>
+</body>
+</html>
